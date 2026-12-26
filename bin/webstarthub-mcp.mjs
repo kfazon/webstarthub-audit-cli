@@ -17,7 +17,8 @@ import readline from 'node:readline';
 
 const REMOTE_MCP_URL = 'https://webstarthub.com/api/tools/mcp.php';
 const VERSION = '1.0.0';
-const PROTOCOL_VERSION = '2025-03-26';
+const PROTOCOL_VERSION = '2025-06-18';
+const SUPPORTED_PROTOCOLS = new Set(['2025-03-26', '2025-06-18', '2025-11-25']);
 
 const LOCAL_CHECKLISTS = {
   'en-gb': {
@@ -151,9 +152,10 @@ function send(msg) {
 async function forwardRemoteToolCall(id, name, args) {
   const res = await fetch(REMOTE_MCP_URL, {
     method: 'POST',
+    signal: AbortSignal.timeout(25000),
     headers: {
       'Content-Type': 'application/json',
-      Accept: 'application/json',
+      Accept: 'application/json, text/event-stream',
       'User-Agent': `webstarthub-audit-mcp/${VERSION} (+https://github.com/kfazon/webstarthub-audit-cli)`,
     },
     body: JSON.stringify({
@@ -183,17 +185,23 @@ async function forwardRemoteToolCall(id, name, args) {
 async function handleRequest(req) {
   const { id, method, params } = req;
 
-  // Notifications carry no id and expect no response
-  if (id === undefined || id === null) {
+  // Notifications have no "id" property at all
+  if (!Object.prototype.hasOwnProperty.call(req, 'id')) {
+    return;
+  }
+  if (id === null || (typeof id !== 'string' && typeof id !== 'number')) {
+    send({ jsonrpc: '2.0', id: null, error: { code: -32600, message: 'Invalid JSON-RPC id.' } });
     return;
   }
 
   if (method === 'initialize') {
+    const requested = String(params?.protocolVersion || '');
+    const negotiated = SUPPORTED_PROTOCOLS.has(requested) ? requested : PROTOCOL_VERSION;
     send({
       jsonrpc: '2.0',
       id,
       result: {
-        protocolVersion: PROTOCOL_VERSION,
+        protocolVersion: negotiated,
         capabilities: { tools: { listChanged: false } },
         serverInfo: { name: 'webstarthub-audit-mcp', version: VERSION },
         instructions:

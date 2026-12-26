@@ -110,7 +110,7 @@ function printReport(data, showFixes) {
   const sSpeed = ps.speed ?? (p.speed?.score != null ? p.speed.score * 5 : 0);
   const sSeo = ps.seo ?? (p.seo?.score != null ? p.seo.score * 5 : 0);
   const sSec = ps.security ?? (p.security?.score != null ? p.security.score * 5 : 0);
-  const sEmail = ps.tech ?? ps.email ?? ((p.email?.score ?? p.tech?.score ?? 0) * 5);
+  const sEmail = ps.email ?? ps.tech ?? ((p.email?.score ?? p.tech?.score ?? 0) * 5);
   const sLegal = ps.compliance ?? (p.compliance?.score != null ? p.compliance.score * 5 : 0);
   const q = data.quota;
   const wf = data.timing || data.waterfall || {};
@@ -157,7 +157,7 @@ function printComparison(a, b) {
     ['Speed', pa.speed ?? (a.pillars?.speed?.score ?? 0) * 5, pb.speed ?? (b.pillars?.speed?.score ?? 0) * 5, 'higher'],
     ['SEO & Google', pa.seo ?? (a.pillars?.seo?.score ?? 0) * 5, pb.seo ?? (b.pillars?.seo?.score ?? 0) * 5, 'higher'],
     ['Security & SSL', pa.security ?? (a.pillars?.security?.score ?? 0) * 5, pb.security ?? (b.pillars?.security?.score ?? 0) * 5, 'higher'],
-    ['Email Trust', pa.tech ?? pa.email ?? (a.pillars?.tech?.score ?? 0) * 5, pb.tech ?? pb.email ?? (b.pillars?.tech?.score ?? 0) * 5, 'higher'],
+    ['Email & Tech', pa.email ?? pa.tech ?? (a.pillars?.tech?.score ?? 0) * 5, pb.email ?? pb.tech ?? (b.pillars?.tech?.score ?? 0) * 5, 'higher'],
     ['2026 Compliance', pa.compliance ?? (a.pillars?.compliance?.score ?? 0) * 5, pb.compliance ?? (b.pillars?.compliance?.score ?? 0) * 5, 'higher'],
     ['TTFB (ms)', a.timing?.ttfb_ms ?? a.pillars?.speed?.ttfb_ms ?? 0, b.timing?.ttfb_ms ?? b.pillars?.speed?.ttfb_ms ?? 0, 'lower'],
   ];
