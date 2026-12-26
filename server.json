@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kfazon/webstarthub-audit-cli",
+  "title": "WebStartHub Website Audit MCP",
+  "description": "Free 24-point website audit MCP server checking Speed (DNS/TLS/TTFB), Google SEO, Security/SSL headers, SPF/DMARC email trust, AI/GEO (/llms.txt), 1-on-1 competitor benchmarks, and 2026 UK/DE/AT/CH/HR compliance with copy-paste fixes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tools.webstarthub.com/",
+  "repository": {
+    "url": "https://github.com/kfazon/webstarthub-audit-cli",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://webstarthub.com/api/tools/mcp.php"
+    }
+  ]
+}

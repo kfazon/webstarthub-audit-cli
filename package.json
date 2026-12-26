@@ -1,0 +1,36 @@
+{
+  "name": "webstarthub-audit-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP Server, CLI & GitHub Action for instant 24-point website performance, SEO, security, SPF/DMARC, AI/GEO, and 2026 EU/DACH/UK compliance audits.",
+  "type": "module",
+  "bin": {
+    "webstarthub-audit": "./bin/webstarthub-audit.mjs",
+    "webstarthub-audit-mcp": "./bin/webstarthub-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-agents",
+    "seo",
+    "website-audit",
+    "performance",
+    "security-headers",
+    "dmarc",
+    "spf",
+    "gdpr",
+    "compliance",
+    "llms-txt",
+    "cli",
+    "github-action"
+  ],
+  "homepage": "https://tools.webstarthub.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kfazon/webstarthub-audit-cli.git"
+  },
+  "license": "MIT"
+}

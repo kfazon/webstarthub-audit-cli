@@ -1,0 +1,36 @@
+name: 'WebStartHub Website Audit'
+description: 'Run a 24-point live Speed, SEO, Security, SPF/DMARC, AI/GEO & 2026 EU/DACH/UK Compliance audit in CI/CD.'
+author: 'INMAR d.o.o. / WebStartHub'
+branding:
+  icon: 'shield'
+  color: 'blue'
+inputs:
+  url:
+    description: 'Public website URL to audit (e.g. https://example.com)'
+    required: true
+  market:
+    description: 'Compliance jurisdiction: en-gb, de-de, de-at, de-ch, or hr-hr'
+    required: false
+    default: 'en-gb'
+  fail-under:
+    description: 'Optional minimum score (0-100) required for the check to pass'
+    required: false
+    default: '0'
+  compare:
+    description: 'Optional second URL for a head-to-head benchmark'
+    required: false
+    default: ''
+runs:
+  using: 'composite'
+  steps:
+    - name: Run WebStartHub Audit CLI
+      shell: bash
+      run: |
+        ARGS=("${{ inputs.url }}" "--market" "${{ inputs.market }}" "--show-fixes")
+        if [ -n "${{ inputs.compare }}" ]; then
+          ARGS+=("--compare" "${{ inputs.compare }}")
+        fi
+        if [ "${{ inputs.fail-under }}" -gt 0 ] 2>/dev/null; then
+          ARGS+=("--fail-under" "${{ inputs.fail-under }}")
+        fi
+        node "${{ github.action_path }}/bin/webstarthub-audit.mjs" "${ARGS[@]}"
