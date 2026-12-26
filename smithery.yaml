@@ -1,0 +1,13 @@
+# Smithery configuration for WebStartHub Website Audit MCP Server
+runtime: "container"
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    () => ({
+      command: 'node',
+      args: ['bin/webstarthub-mcp.mjs'],
+      env: {}
+    })

@@ -9,16 +9,6 @@
     "url": "https://github.com/kfazon/webstarthub-audit-cli",
     "source": "github"
   },
-  "packages": [
-    {
-      "registryType": "npm",
-      "identifier": "webstarthub-audit-cli",
-      "version": "1.0.0",
-      "transport": {
-        "type": "stdio"
-      }
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",
