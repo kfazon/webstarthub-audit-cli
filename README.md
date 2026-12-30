@@ -1,9 +1,13 @@
 # WebStartHub Website Audit — MCP Server, CLI & GitHub Action
 
+[![WebStartHub MCP server on Glama](https://glama.ai/mcp/servers/kfazon/webstarthub-audit-cli/badge)](https://glama.ai/mcp/servers/kfazon/webstarthub-audit-cli)
+
 Zero-dependency **MCP Server (Remote Streamable HTTP + Local stdio)**, **CLI**, and **GitHub Action** for instant **24-point website audits** covering **Speed (DNS/TLS/TTFB waterfall)**, **Google SEO**, **Security & SSL Headers**, **Email Trust (SPF / DMARC)**, **AI/GEO (`/llms.txt`)**, **1-on-1 competitor benchmarking**, and **2026 UK / DE / AT / CH / HR legal compliance** — with **1-click copy-paste remediation snippets** and **no login or API key required**.
 
 - **Interactive Web App:** [tools.webstarthub.com](https://tools.webstarthub.com/)
 - **Remote MCP Endpoint (Zero Install):** `https://webstarthub.com/api/tools/mcp.php`
+- **Glama MCP Listing & Inspector:** [glama.ai/mcp/servers/kfazon/webstarthub-audit-cli](https://glama.ai/mcp/servers/kfazon/webstarthub-audit-cli) — browse all exposed tools, review quality grades, and test the server online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
+- **Official MCP Registry:** `io.github.kfazon/webstarthub-audit-cli`
 - **Free Fair-Use Quota:** Up to **15 live scans/hour** and **30 live scans/day** per IP. Repeated checks served from the 24-hour cache do **not** consume daily quota.
 
 ---
