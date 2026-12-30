@@ -130,6 +130,24 @@ javascript:window.open('https://tools.webstarthub.com/?url='+encodeURIComponent(
 
 ---
 
+## 6. Free Browser Tools Hub (9 Tools · Zero Uploads · Zero Login)
+
+Alongside the Website Audit MCP & CLI, the [WebStartHub Free Tools Hub](https://webstarthub.com/en-gb/tools/) provides 9 free small-business utilities (localized for UK, DE, AT, CH & HR) — 8 of which run **100% client-side in your browser** with zero server uploads:
+
+| Tool | What It Does | Direct Link |
+| :--- | :--- | :--- |
+| **Website Audit (0–100)** | 24-point Speed, SEO, SSL, SPF/DMARC, AI/GEO & 2026 compliance check + 1-on-1 compare | [Website Audit](https://webstarthub.com/en-gb/tools/website-audit/) |
+| **E-Invoice XML & ZUGFeRD Viewer** | Local UBL 2.1, Peppol BIS 3.0, XRechnung CII & ZUGFeRD PDF viewer with A4 print & CSV export | [E-Invoice Viewer](https://webstarthub.com/en-gb/tools/ubl-einvoice-viewer/) |
+| **2026 Statutory Disclosure Generator** | Market-isolated company disclosure templates (UK Companies Act, DE § 5 DDG, AT ECG, CH UWG, HR ZTD) | [Disclosure Generator](https://webstarthub.com/en-gb/tools/company-disclosure-generator/) |
+| **Business Email Signature Generator** | 600px table inline-CSS dark-mode-safe HTML for Outlook, Gmail & Apple Mail (1-click rich copy) | [Email Signature](https://webstarthub.com/en-gb/tools/email-signature-generator/) |
+| **WebP / JPEG / PNG Image Optimizer** | Local HTML5 Canvas batch resizer (up to 10 images) with 1600/1200/800px presets & 1-click `.ZIP` | [Image Optimizer](https://webstarthub.com/en-gb/tools/image-optimizer/) |
+| **Website & Commission ROI Calculator** | 36-month agency vs. €0-upfront TCO and portal commission savings (0% direct bookings) | [ROI Calculator](https://webstarthub.com/en-gb/tools/website-roi-calculator/) |
+| **Google SERP & Snippet Preview** | True pixel-width Google title (580 px) & description (920 px) simulator | [SERP Preview](https://webstarthub.com/en-gb/tools/google-serp-preview/) |
+| **2026 Website Compliance Checklist** | Interactive jurisdiction-specific compliance checklist (UK, DE, AT, CH, HR) | [2026 Checklist](https://webstarthub.com/en-gb/tools/website-compliance-2026/) |
+| **Business QR Code Generator** | Local SVG & PNG generator for EPC SEPA payments, Google Reviews cards & Guest Wi-Fi | [QR Generator](https://webstarthub.com/en-gb/tools/business-qr-generator/) |
+
+---
+
 ## Fair Use & Security
 
 - **Public URLs only:** Private IP ranges, loopback addresses, link-local metadata endpoints, and non-standard ports are strictly blocked (SSRF protection).
